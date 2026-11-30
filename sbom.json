@@ -1,11 +1,11 @@
 {
-  "generated": "2026-11-19T09:00:21Z",
+  "generated": "2026-11-30T08:59:46Z",
   "image": "nocodb",
   "tags": {
     "latest": {
       "app_version": "0.301.3",
       "arch": "amd64",
-      "generated": "2026-11-19T08:56:26Z",
+      "generated": "2026-11-30T08:57:12Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -91,7 +91,7 @@
               "BSD2CLAUSE"
             ],
             "name": "FreeBSD-libarchive",
-            "version": "15.1"
+            "version": "15.1p7"
           },
           {
             "licenses": [
@@ -119,7 +119,7 @@
               "BSD2CLAUSE"
             ],
             "name": "FreeBSD-libldns",
-            "version": "15.1"
+            "version": "15.1p7"
           },
           {
             "licenses": [
@@ -161,14 +161,14 @@
               "BSD2CLAUSE"
             ],
             "name": "FreeBSD-openssl",
-            "version": "15.1"
+            "version": "15.1p7"
           },
           {
             "licenses": [
               "BSD2CLAUSE"
             ],
             "name": "FreeBSD-openssl-lib",
-            "version": "15.1p4"
+            "version": "15.1p7"
           },
           {
             "licenses": [
@@ -182,7 +182,7 @@
               "BSD2CLAUSE"
             ],
             "name": "FreeBSD-pkg-bootstrap",
-            "version": "15.1"
+            "version": "15.1p7"
           },
           {
             "licenses": [
@@ -203,7 +203,7 @@
               "BSD2CLAUSE"
             ],
             "name": "FreeBSD-runtime",
-            "version": "15.1p6"
+            "version": "15.1p7"
           },
           {
             "licenses": [
@@ -238,7 +238,7 @@
               "CDDL-1.0"
             ],
             "name": "FreeBSD-zfs-lib",
-            "version": "15.1p1"
+            "version": "15.1p7"
           },
           {
             "licenses": [
@@ -252,7 +252,7 @@
               "PD"
             ],
             "name": "FreeBSD-zoneinfo",
-            "version": "15.1p5"
+            "version": "15.1p7"
           },
           {
             "licenses": [
@@ -266,7 +266,7 @@
               "APACHE20"
             ],
             "name": "ImageMagick7",
-            "version": "7.1.2.34"
+            "version": "7.1.2.34_1"
           },
           {
             "licenses": [
@@ -280,7 +280,7 @@
               "BSD2CLAUSE"
             ],
             "name": "aom",
-            "version": "3.15.3"
+            "version": "3.15.3_1"
           },
           {
             "licenses": [
@@ -330,7 +330,7 @@
               "MPL20"
             ],
             "name": "ca_root_nss",
-            "version": "3.132"
+            "version": "3.134"
           },
           {
             "licenses": [
@@ -367,7 +367,7 @@
               "CUPS"
             ],
             "name": "cups",
-            "version": "2.4.20"
+            "version": "2.4.20_1"
           },
           {
             "licenses": [
@@ -381,7 +381,7 @@
               "BSD2CLAUSE"
             ],
             "name": "dav1d",
-            "version": "1.5.4"
+            "version": "1.5.5"
           },
           {
             "licenses": [
@@ -399,10 +399,17 @@
           },
           {
             "licenses": [
+              "BSD2CLAUSE"
+            ],
+            "name": "dsu",
+            "version": "0.1.1"
+          },
+          {
+            "licenses": [
               "MIT"
             ],
             "name": "expat",
-            "version": "2.9.0"
+            "version": "2.10.0"
           },
           {
             "licenses": [
@@ -410,7 +417,7 @@
               "GPLv3+"
             ],
             "name": "ffmpeg",
-            "version": "9.0.2,1"
+            "version": "9.0.2_1,1"
           },
           {
             "licenses": [
@@ -527,7 +534,7 @@
               "LGPL21+"
             ],
             "name": "gpgme",
-            "version": "2.1.2"
+            "version": "2.3.1"
           },
           {
             "licenses": [
@@ -935,7 +942,7 @@
               "LGPL3+"
             ],
             "name": "libheif",
-            "version": "1.23.6"
+            "version": "1.23.7"
           },
           {
             "licenses": [
@@ -964,7 +971,7 @@
               "BSD3CLAUSE"
             ],
             "name": "libjxl",
-            "version": "0.12.0_1"
+            "version": "0.13.0"
           },
           {
             "licenses": [
@@ -1350,14 +1357,14 @@
               "MPL20"
             ],
             "name": "nspr",
-            "version": "4.39"
+            "version": "4.41"
           },
           {
             "licenses": [
               "MPL20"
             ],
             "name": "nss",
-            "version": "3.133"
+            "version": "3.134"
           },
           {
             "licenses": [
@@ -1464,6 +1471,13 @@
             ],
             "name": "pkg",
             "version": "2.9.2"
+          },
+          {
+            "licenses": [
+              "BSD2CLAUSE"
+            ],
+            "name": "pkg-slim",
+            "version": "0.1.2"
           },
           {
             "licenses": [
@@ -1630,7 +1644,7 @@
               "LGPL21"
             ],
             "name": "vips",
-            "version": "8.18.6_1"
+            "version": "8.18.6_2"
           },
           {
             "licenses": [
@@ -1718,42 +1732,42 @@
           {
             "name": "@ai-sdk/amazon-bedrock",
             "purl": "",
-            "version": "4.0.217"
+            "version": "4.0.221"
           },
           {
             "name": "@ai-sdk/anthropic",
             "purl": "",
-            "version": "3.0.143"
+            "version": "3.0.146"
           },
           {
             "name": "@ai-sdk/azure",
             "purl": "",
-            "version": "3.0.155"
+            "version": "3.0.158"
           },
           {
             "name": "@ai-sdk/deepseek",
             "purl": "",
-            "version": "2.0.82"
+            "version": "2.0.84"
           },
           {
             "name": "@ai-sdk/gateway",
             "purl": "",
-            "version": "3.0.238"
+            "version": "3.0.244"
           },
           {
             "name": "@ai-sdk/google",
             "purl": "",
-            "version": "3.0.147"
+            "version": "3.0.152"
           },
           {
             "name": "@ai-sdk/groq",
             "purl": "",
-            "version": "3.0.84"
+            "version": "3.0.86"
           },
           {
             "name": "@ai-sdk/openai",
             "purl": "",
-            "version": "3.0.144"
+            "version": "3.0.147"
           },
           {
             "name": "@ai-sdk/openai-compatible",
@@ -1818,17 +1832,17 @@
           {
             "name": "@aws-sdk/checksums",
             "purl": "",
-            "version": "3.1002.5"
+            "version": "3.1002.7"
           },
           {
             "name": "@aws-sdk/client-cognito-identity-provider",
             "purl": "",
-            "version": "3.1172.0"
+            "version": "3.1181.0"
           },
           {
             "name": "@aws-sdk/client-kinesis",
             "purl": "",
-            "version": "3.1172.0"
+            "version": "3.1181.0"
           },
           {
             "name": "@aws-sdk/client-s3",
@@ -1838,12 +1852,12 @@
           {
             "name": "@aws-sdk/client-ses",
             "purl": "",
-            "version": "3.1172.0"
+            "version": "3.1181.0"
           },
           {
             "name": "@aws-sdk/client-sns",
             "purl": "",
-            "version": "3.1172.0"
+            "version": "3.1181.0"
           },
           {
             "name": "@aws-sdk/client-sts",
@@ -1853,47 +1867,47 @@
           {
             "name": "@aws-sdk/core",
             "purl": "",
-            "version": "3.981.0"
+            "version": "3.981.2"
           },
           {
             "name": "@aws-sdk/credential-provider-env",
             "purl": "",
-            "version": "3.972.84"
+            "version": "3.972.86"
           },
           {
             "name": "@aws-sdk/credential-provider-http",
             "purl": "",
-            "version": "3.972.86"
+            "version": "3.972.88"
           },
           {
             "name": "@aws-sdk/credential-provider-ini",
             "purl": "",
-            "version": "3.973.30"
+            "version": "3.973.32"
           },
           {
             "name": "@aws-sdk/credential-provider-login",
             "purl": "",
-            "version": "3.972.92"
+            "version": "3.972.94"
           },
           {
             "name": "@aws-sdk/credential-provider-node",
             "purl": "",
-            "version": "3.972.97"
+            "version": "3.972.99"
           },
           {
             "name": "@aws-sdk/credential-provider-process",
             "purl": "",
-            "version": "3.972.84"
+            "version": "3.972.86"
           },
           {
             "name": "@aws-sdk/credential-provider-sso",
             "purl": "",
-            "version": "3.973.28"
+            "version": "3.973.30"
           },
           {
             "name": "@aws-sdk/credential-provider-web-identity",
             "purl": "",
-            "version": "3.972.90"
+            "version": "3.972.92"
           },
           {
             "name": "@aws-sdk/ec2-metadata-service",
@@ -1903,47 +1917,47 @@
           {
             "name": "@aws-sdk/lib-storage",
             "purl": "",
-            "version": "3.1172.0"
+            "version": "3.1181.0"
           },
           {
             "name": "@aws-sdk/middleware-bucket-endpoint",
             "purl": "",
-            "version": "3.972.63"
+            "version": "3.972.65"
           },
           {
             "name": "@aws-sdk/middleware-expect-continue",
             "purl": "",
-            "version": "3.972.59"
+            "version": "3.972.61"
           },
           {
             "name": "@aws-sdk/middleware-flexible-checksums",
             "purl": "",
-            "version": "3.974.68"
+            "version": "3.974.70"
           },
           {
             "name": "@aws-sdk/middleware-location-constraint",
             "purl": "",
-            "version": "3.972.56"
+            "version": "3.972.58"
           },
           {
             "name": "@aws-sdk/middleware-sdk-s3",
             "purl": "",
-            "version": "3.972.90"
+            "version": "3.972.92"
           },
           {
             "name": "@aws-sdk/middleware-ssec",
             "purl": "",
-            "version": "3.972.56"
+            "version": "3.972.58"
           },
           {
             "name": "@aws-sdk/nested-clients",
             "purl": "",
-            "version": "3.998.3"
+            "version": "3.998.5"
           },
           {
             "name": "@aws-sdk/s3-request-presigner",
             "purl": "",
-            "version": "3.1172.0"
+            "version": "3.1181.0"
           },
           {
             "name": "@aws-sdk/signature-v4-multi-region",
@@ -1953,7 +1967,7 @@
           {
             "name": "@aws-sdk/token-providers",
             "purl": "",
-            "version": "3.1166.0"
+            "version": "3.1177.0"
           },
           {
             "name": "@aws-sdk/types",
@@ -2063,7 +2077,7 @@
           {
             "name": "@babel/helper-string-parser",
             "purl": "",
-            "version": "7.29.14"
+            "version": "7.29.15"
           },
           {
             "name": "@babel/helper-validator-identifier",
@@ -2073,17 +2087,17 @@
           {
             "name": "@babel/parser",
             "purl": "",
-            "version": "7.29.14"
+            "version": "7.29.15"
           },
           {
             "name": "@babel/runtime",
             "purl": "",
-            "version": "7.29.14"
+            "version": "7.29.16"
           },
           {
             "name": "@babel/types",
             "purl": "",
-            "version": "7.29.14"
+            "version": "7.29.15"
           },
           {
             "name": "@borewit/text-codec",
@@ -2093,7 +2107,7 @@
           {
             "name": "@bramus/specificity",
             "purl": "",
-            "version": "2.4.3"
+            "version": "2.4.5"
           },
           {
             "name": "@bufbuild/protobuf",
@@ -2248,7 +2262,7 @@
           {
             "name": "@hono/node-server",
             "purl": "",
-            "version": "2.1.9"
+            "version": "2.1.11"
           },
           {
             "name": "@ioredis/as-callback",
@@ -2279,46 +2293,6 @@
             "name": "@jridgewell/sourcemap-codec",
             "purl": "",
             "version": "1.6.0"
-          },
-          {
-            "name": "@jupyterlite/app",
-            "purl": "",
-            "version": "0.5.1"
-          },
-          {
-            "name": "@jupyterlite/app-consoles",
-            "purl": "",
-            "version": "0.5.1"
-          },
-          {
-            "name": "@jupyterlite/app-edit",
-            "purl": "",
-            "version": "0.5.1"
-          },
-          {
-            "name": "@jupyterlite/app-lab",
-            "purl": "",
-            "version": "0.5.1"
-          },
-          {
-            "name": "@jupyterlite/app-notebooks",
-            "purl": "",
-            "version": "0.5.1"
-          },
-          {
-            "name": "@jupyterlite/app-repl",
-            "purl": "",
-            "version": "0.5.1"
-          },
-          {
-            "name": "@jupyterlite/app-tree",
-            "purl": "",
-            "version": "0.5.1"
-          },
-          {
-            "name": "@jupyterlite/pyodide-kernel-extension",
-            "purl": "",
-            "version": "0.5.2"
           },
           {
             "name": "@linear/sdk",
@@ -2568,7 +2542,7 @@
           {
             "name": "@octokit/endpoint",
             "purl": "",
-            "version": "11.0.5"
+            "version": "11.0.6"
           },
           {
             "name": "@octokit/graphql",
@@ -2628,7 +2602,7 @@
           {
             "name": "@octokit/request",
             "purl": "",
-            "version": "10.0.16"
+            "version": "10.0.19"
           },
           {
             "name": "@octokit/request-error",
@@ -3043,7 +3017,7 @@
           {
             "name": "@smithy/core",
             "purl": "",
-            "version": "3.41.0"
+            "version": "3.41.1"
           },
           {
             "name": "@smithy/credential-provider-imds",
@@ -3158,7 +3132,7 @@
           {
             "name": "@types/body-parser",
             "purl": "",
-            "version": "1.19.6"
+            "version": "2.2.0"
           },
           {
             "name": "@types/btoa-lite",
@@ -3361,6 +3335,11 @@
             "version": "3.2.0"
           },
           {
+            "name": "@vscode/diff",
+            "purl": "",
+            "version": "0.0.2-145"
+          },
+          {
             "name": "@vue-flow/core",
             "purl": "",
             "version": "1.48.2"
@@ -3368,47 +3347,47 @@
           {
             "name": "@vue/compiler-core",
             "purl": "",
-            "version": "3.5.45"
+            "version": "3.5.46"
           },
           {
             "name": "@vue/compiler-dom",
             "purl": "",
-            "version": "3.5.45"
+            "version": "3.5.46"
           },
           {
             "name": "@vue/compiler-sfc",
             "purl": "",
-            "version": "3.5.45"
+            "version": "3.5.46"
           },
           {
             "name": "@vue/compiler-ssr",
             "purl": "",
-            "version": "3.5.45"
+            "version": "3.5.46"
           },
           {
             "name": "@vue/reactivity",
             "purl": "",
-            "version": "3.5.45"
+            "version": "3.5.46"
           },
           {
             "name": "@vue/runtime-core",
             "purl": "",
-            "version": "3.5.45"
+            "version": "3.5.46"
           },
           {
             "name": "@vue/runtime-dom",
             "purl": "",
-            "version": "3.5.45"
+            "version": "3.5.46"
           },
           {
             "name": "@vue/server-renderer",
             "purl": "",
-            "version": "3.5.45"
+            "version": "3.5.46"
           },
           {
             "name": "@vue/shared",
             "purl": "",
-            "version": "3.5.45"
+            "version": "3.5.46"
           },
           {
             "name": "@vueuse/core",
@@ -3434,11 +3413,6 @@
             "name": "@xmldom/xmldom",
             "purl": "",
             "version": "0.8.15"
-          },
-          {
-            "name": "MathJax-grunt-cleaner",
-            "purl": "",
-            "version": "0.1.0"
           },
           {
             "name": "abbrev",
@@ -3498,7 +3472,7 @@
           {
             "name": "ai",
             "purl": "",
-            "version": "6.0.333"
+            "version": "6.0.339"
           },
           {
             "name": "airtable",
@@ -3798,7 +3772,7 @@
           {
             "name": "bowser",
             "purl": "",
-            "version": "2.15.0"
+            "version": "2.15.1"
           },
           {
             "name": "boxen",
@@ -4093,7 +4067,7 @@
           {
             "name": "cross-spawn",
             "purl": "",
-            "version": "7.0.6"
+            "version": "7.1.2"
           },
           {
             "name": "crypto-js",
@@ -4323,7 +4297,7 @@
           {
             "name": "dompurify",
             "purl": "",
-            "version": "3.4.15"
+            "version": "3.4.17"
           },
           {
             "name": "domutils",
@@ -4413,7 +4387,7 @@
           {
             "name": "engine.io",
             "purl": "",
-            "version": "6.6.11"
+            "version": "6.6.13"
           },
           {
             "name": "engine.io-parser",
@@ -4938,7 +4912,7 @@
           {
             "name": "hono",
             "purl": "",
-            "version": "4.13.19"
+            "version": "4.13.23"
           },
           {
             "name": "hosted-git-info",
@@ -5346,16 +5320,6 @@
             "version": "2.0.2"
           },
           {
-            "name": "jupyterlab-jupytext",
-            "purl": "",
-            "version": "1.4.5"
-          },
-          {
-            "name": "jupyterlab_pygments",
-            "purl": "",
-            "version": "0.3.0"
-          },
-          {
             "name": "just-diff",
             "purl": "",
             "version": "6.0.2"
@@ -5703,7 +5667,7 @@
           {
             "name": "monaco-editor",
             "purl": "",
-            "version": "0.57.0"
+            "version": "0.58.0"
           },
           {
             "name": "monacopilot",
@@ -5748,12 +5712,7 @@
           {
             "name": "mysql2",
             "purl": "",
-            "version": "3.24.6"
-          },
-          {
-            "name": "named-placeholders",
-            "purl": "",
-            "version": "1.1.6"
+            "version": "3.26.0"
           },
           {
             "name": "nan",
@@ -5823,7 +5782,7 @@
           {
             "name": "netmask",
             "purl": "",
-            "version": "2.1.1"
+            "version": "2.1.2"
           },
           {
             "name": "nocodb",
@@ -5838,7 +5797,7 @@
           {
             "name": "node-abi",
             "purl": "",
-            "version": "3.101.0"
+            "version": "3.104.0"
           },
           {
             "name": "node-abort-controller",
@@ -5973,7 +5932,7 @@
           {
             "name": "oauth4webapi",
             "purl": "",
-            "version": "3.8.8"
+            "version": "3.8.9"
           },
           {
             "name": "object-assign",
@@ -6333,7 +6292,7 @@
           {
             "name": "pkce-challenge",
             "purl": "",
-            "version": "5.0.1"
+            "version": "5.0.2"
           },
           {
             "name": "platform",
@@ -6343,7 +6302,7 @@
           {
             "name": "postcss",
             "purl": "",
-            "version": "8.5.33"
+            "version": "8.5.34"
           },
           {
             "name": "postcss-selector-parser",
@@ -6603,7 +6562,7 @@
           {
             "name": "request-filtering-agent",
             "purl": "",
-            "version": "3.2.1"
+            "version": "3.3.1"
           },
           {
             "name": "request-ip",
@@ -6853,7 +6812,7 @@
           {
             "name": "socket.io-adapter",
             "purl": "",
-            "version": "2.5.8"
+            "version": "2.5.9"
           },
           {
             "name": "socket.io-parser",
@@ -6863,7 +6822,7 @@
           {
             "name": "socks",
             "purl": "",
-            "version": "2.8.10"
+            "version": "2.8.11"
           },
           {
             "name": "socks-proxy-agent",
@@ -6883,7 +6842,7 @@
           {
             "name": "source-map-js",
             "purl": "",
-            "version": "1.2.3"
+            "version": "1.3.0"
           },
           {
             "name": "spdx-exceptions",
@@ -6918,7 +6877,7 @@
           {
             "name": "sql-escaper",
             "purl": "",
-            "version": "1.9.1"
+            "version": "1.10.0"
           },
           {
             "name": "sqlite3",
@@ -7003,7 +6962,7 @@
           {
             "name": "string_decoder",
             "purl": "",
-            "version": "1.3.0"
+            "version": "1.4.0"
           },
           {
             "name": "strip-ansi",
@@ -7063,7 +7022,7 @@
           {
             "name": "tar-fs",
             "purl": "",
-            "version": "2.1.5"
+            "version": "2.1.6"
           },
           {
             "name": "tar-stream",
@@ -7128,12 +7087,12 @@
           {
             "name": "tldts",
             "purl": "",
-            "version": "7.5.4"
+            "version": "7.6.3"
           },
           {
             "name": "tldts-core",
             "purl": "",
-            "version": "7.5.4"
+            "version": "7.6.3"
           },
           {
             "name": "tmp",
@@ -7358,7 +7317,7 @@
           {
             "name": "vue",
             "purl": "",
-            "version": "3.5.45"
+            "version": "3.5.46"
           },
           {
             "name": "vue-demi",
@@ -7488,7 +7447,7 @@
           {
             "name": "xml-naming",
             "purl": "",
-            "version": "0.3.0"
+            "version": "0.3.1"
           },
           {
             "name": "xml2js",
@@ -7549,11 +7508,6 @@
         "php": [],
         "python": [
           {
-            "name": "example",
-            "purl": "",
-            "version": "21.12"
-          },
-          {
             "name": "numpy",
             "purl": "",
             "version": "2.4.6"
@@ -7570,15 +7524,15 @@
       "source": "upstream",
       "summary": {
         "dotnet": 0,
-        "freebsd": 235,
+        "freebsd": 237,
         "go": 0,
         "java": 0,
-        "node": 1169,
+        "node": 1158,
         "php": 0,
-        "python": 3,
+        "python": 2,
         "ruby": 0,
         "rust": 0,
-        "total": 1407
+        "total": 1397
       }
     }
   }
