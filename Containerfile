@@ -81,7 +81,8 @@ LABEL org.opencontainers.image.title="NocoDB" \
       io.daemonless.packages="${PACKAGES}"
 
 # Install runtime dependencies (vips is needed at runtime too — sharp links libvips-cpp.so)
-RUN pkg update && \
+RUN pkg-slim enable && \
+    pkg update && \
     pkg install -y \
     ${PACKAGES} && \
     pkg clean -ay && \
