@@ -18,12 +18,8 @@ Free and self-hostable Airtable alternative — turn any database into a smart s
 | **Source** | [https://github.com/nocodb/nocodb](https://github.com/nocodb/nocodb) |
 | **Website** | [https://nocodb.com/](https://nocodb.com/) |
 
-## Version Tags
-| Tag | Description | Best For |
-| :--- | :--- | :--- |
-| `latest` | **Upstream Binary**. Built from official release. | Most users — recommended. |
-
 ## Prerequisites
+
 Before deploying, ensure your host environment is ready. See the [Quick Start Guide](https://daemonless.io/guides/quick-start) for host setup instructions.
 
 ## Deployment
@@ -109,6 +105,14 @@ Save the files above, then run `appjail-director up`.
 >
 > To avoid exposing ports, just remove the `expose` option in your `appjail-director.yml` or from your command-line arguments.
 
+### Fjord
+
+Install and manage **NocoDB** on FreeBSD with [fjord](https://fjord.daemonless.io):
+
+```bash
+fjord install nocodb
+```
+
 ### Bastille
 
 > [!WARNING]
@@ -154,6 +158,11 @@ Open `http://<server>:8080` from another machine (the server's own browser can't
 | Port | Protocol | Description |
 |------|----------|-------------|
 | `8080` | TCP | Web UI |
+
+## Version Tags
+| Tag | Description | Best For |
+| :--- | :--- | :--- |
+| `latest` | **Upstream Binary**. Built from official release. | Most users — recommended. |
 
 **Architectures:** amd64
 **User:** `bsd` (UID/GID via PUID/PGID, defaults to 1000:1000)
