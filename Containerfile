@@ -5,7 +5,7 @@
 # --------------------------------------------------------------------------
 
 ARG BASE_VERSION=15.1
-ARG NODE_VERSION=22
+ARG NODE_VERSION=24
 FROM ghcr.io/daemonless/base-exec:${BASE_VERSION} AS builder
 ARG NODE_VERSION
 
