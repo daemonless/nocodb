@@ -3,7 +3,7 @@ name: nocodb
 x-daemonless:
   title: "NocoDB"
   icon: ":material-table:"  # https://pictogrammers.com/library/mdi/ (material-) or https://simpleicons.org/ (simple-)
-  category: "Utilities"
+  category: "Productivity & Docs"
   description: "Free and self-hostable Airtable alternative — turn any database into a smart spreadsheet."
   upstream_url: "https://github.com/nocodb/nocodb"
   web_url: "https://nocodb.com/"
