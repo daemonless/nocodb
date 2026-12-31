@@ -4,7 +4,7 @@
 # Source: Containerfile.j2
 # --------------------------------------------------------------------------
 
-ARG BASE_VERSION=15.1
+ARG BASE_VERSION=15
 ARG NODE_VERSION=24
 FROM ghcr.io/daemonless/base-exec:${BASE_VERSION} AS builder
 ARG NODE_VERSION
@@ -71,7 +71,7 @@ LABEL org.opencontainers.image.title="NocoDB" \
       org.opencontainers.image.licenses="Sustainable-Use-1.0" \
       org.opencontainers.image.vendor="daemonless" \
       org.opencontainers.image.authors="daemonless" \
-      io.daemonless.category="Utilities" \
+      io.daemonless.category="Productivity & Docs" \
       io.daemonless.port="8080" \
       io.daemonless.volumes="/config" \
       io.daemonless.arch="${FREEBSD_ARCH}" \
